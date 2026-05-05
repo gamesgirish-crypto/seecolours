@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChromaLens Camera</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<video id="video" autoplay playsinline muted style="display:none;"></video>
+<canvas id="canvas"></canvas>
+
+<div class="slider">
+  <input type="range" min="0" max="100" value="80" id="intensity">
+</div>
+
+<div class="controls">
+  <button onclick="setFilter('none')" id="none" class="active">Normal</button>
+  <button onclick="setFilter('deuter')" id="deuter">Deuter</button>
+  <button onclick="setFilter('protan')" id="protan">Protan</button>
+  <button onclick="setFilter('tritan')" id="tritan">Tritan</button>
+  <button onclick="setFilter('achro')" id="achro">Mono</button>
+
+  <button onclick="setMode('simulate')" id="sim">Sim</button>
+  <button onclick="setMode('correct')" id="corr" class="active">Correct</button>
+
+  <button onclick="capture()">📸</button>
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
